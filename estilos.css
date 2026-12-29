@@ -2,3 +2,47 @@
 
 
 .categories button:nth-child(n+4) img{object-position:center 38%}
+
+/* Botón flotante de WhatsApp: refuerzo de visibilidad en móviles */
+@media (max-width: 700px) {
+  .floating {
+    display: inline-flex !important;
+    position: fixed !important;
+    right: 14px !important;
+    bottom: calc(14px + env(safe-area-inset-bottom, 0px)) !important;
+    left: auto !important;
+    width: auto !important;
+    min-width: 224px !important;
+    min-height: 60px !important;
+    height: 60px !important;
+    padding: 9px 16px !important;
+    gap: 10px !important;
+    border: 2px solid #fff !important;
+    border-radius: 999px !important;
+    background: #08a84e !important;
+    color: #fff !important;
+    box-shadow: 0 5px 22px rgba(0,0,0,.32) !important;
+    font-size: 14px !important;
+    line-height: 1.15 !important;
+    font-weight: 850 !important;
+    white-space: nowrap !important;
+    z-index: 9999 !important;
+  }
+  .floating .wa-icon {
+    display: grid !important;
+    flex: 0 0 38px !important;
+    place-items: center !important;
+    width: 38px !important;
+    height: 38px !important;
+    border: 2px solid #fff !important;
+    border-radius: 50% !important;
+    font-size: 25px !important;
+    line-height: 1 !important;
+  }
+  .floating span:last-child {
+    display: inline !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    white-space: nowrap !important;
+  }
+}
